@@ -1,0 +1,2 @@
+New line at the start
+Other new line. Hello world!
